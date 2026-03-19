@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Bienvenido a mi truco-bank</h1>
+    <form action="truco-bank.php" method="post">
+        <label for="nombre">Ingresa tu nombre:</label>
+        <input type="text" id="nombre" name="nombre" required>
+        <br>
+        <label for="edad">Ingresa tu edad:</label>
+        <input type="number" id="edad" name="edad" required>
+        <br>
+        <label for="saldo">Ingresa tu saldo:</label>
+        <input type="number" id="saldo" name="saldo" step="0.01" required>
+        <br>
+        <button type="submit">Enviar</button>
+    </form>
+</body>
+</html>
